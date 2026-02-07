@@ -1,0 +1,43 @@
+# Python编译文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 数据文件夹
+/data*
+*/data*
+
+# 临时文件
+*.tmp
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 日志文件
+*.log
+logs/
+
+# IDE配置
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# 环境文件
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# 测试输出
+.pytest_cache/
+
+# 其他临时文件
+.temp/
+.cache/
